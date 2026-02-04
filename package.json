@@ -1,10 +1,10 @@
 {
-  "name": "@sshadows/objid-mcp",
+  "name": "@iflow-mcp/sshadows-objid-mcp",
   "version": "2.2.0",
   "description": "MCP server for AL Object ID Ninja - Provides intelligent object ID management for Microsoft Dynamics 365 Business Central development",
   "main": "dist/v2/server.js",
   "bin": {
-    "objid-mcp": "./dist/v2/server.js"
+    "iflow-mcp-sshadows-objid-mcp": "./dist/v2/server.js"
   },
   "files": [
     "dist/v2/**/*",
